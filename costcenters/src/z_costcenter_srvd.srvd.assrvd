@@ -1,0 +1,4 @@
+@EndUserText.label: 'CostCenters service definition'
+define service Z_COSTCENTER_SRVD {
+  expose ZC_COSTCENTER as CostCenter;
+}

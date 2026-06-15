@@ -1,0 +1,4 @@
+@EndUserText.label: 'Materials service definition'
+define service Z_MATERIAL_SRVD {
+  expose ZC_MATERIAL as Material;
+}

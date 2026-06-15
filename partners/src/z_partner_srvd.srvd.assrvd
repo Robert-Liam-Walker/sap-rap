@@ -1,0 +1,4 @@
+@EndUserText.label: 'Partners service definition'
+define service Z_PARTNER_SRVD {
+  expose ZC_PARTNER as Partner;
+}

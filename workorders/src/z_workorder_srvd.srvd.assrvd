@@ -1,0 +1,4 @@
+@EndUserText.label: 'WorkOrders service definition'
+define service Z_WORKORDER_SRVD {
+  expose ZC_WORKORDER as WorkOrder;
+}

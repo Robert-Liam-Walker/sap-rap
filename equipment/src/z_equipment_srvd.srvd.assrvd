@@ -1,0 +1,4 @@
+@EndUserText.label: 'Equipment service definition'
+define service Z_EQUIPMENT_SRVD {
+  expose ZC_EQUIPMENT as Equipment;
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'ServiceRequests service definition'
+define service Z_SERVICEREQUEST_SRVD {
+  expose ZC_SERVICEREQUEST as ServiceRequest;
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'PurchaseOrders service definition'
+define service Z_PURCHASEORDER_SRVD {
+  expose ZC_PURCHASEORDER as PurchaseOrder;
+}

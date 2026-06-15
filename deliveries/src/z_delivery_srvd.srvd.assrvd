@@ -1,0 +1,4 @@
+@EndUserText.label: 'Deliveries service definition'
+define service Z_DELIVERY_SRVD {
+  expose ZC_DELIVERY as Delivery;
+}

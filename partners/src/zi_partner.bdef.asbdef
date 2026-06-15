@@ -1,0 +1,39 @@
+managed implementation in class ZBP_PARTNER unique;
+strict ( 2 );
+
+define behavior for ZI_PARTNER alias Partner
+persistent table ZTPARTNER
+lock master
+authorization master ( instance )
+etag master LocalLastChangedAt
+{
+  field ( numbering : managed, readonly ) PartnerUuid;
+  field ( readonly ) CreatedBy, CreatedAt, LastChangedBy, LastChangedAt, LocalLastChangedAt;
+  field ( mandatory ) Title;
+
+  create;
+  update;
+  delete;
+
+  action ( features : instance ) submit result [1] $self;
+
+  determination setInitialStatus on modify { create; }
+  validation validateAmount on save { create; update; field Amount; }
+
+  mapping for ZTPARTNER
+  {
+    PartnerUuid      = partner_uuid;
+    PartnerId        = partner_id;
+    Title           = title;
+    Status          = status;
+    Amount          = amount;
+    CurrencyCode    = currency_code;
+    PartnerDate      = partner_date;
+    Description     = description;
+    CreatedBy       = created_by;
+    CreatedAt       = created_at;
+    LastChangedBy   = last_changed_by;
+    LastChangedAt   = last_changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+}
